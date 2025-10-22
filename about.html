@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Me</title>
+    <style>
+        :root {
+            --primary-color: #2c3e50;
+            --secondary-color: #34495e;
+            --bg-color: #f8f9fa;
+            --text-color: #333;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: var(--text-color);
+            background: linear-gradient(rgba(0, 0, 0, 0.9), rgba(0, 0, 0, 0.7)),
+                url(house.jpg) center no-repeat;
+            background-size: cover;   
+            margin: 0;
+            padding: 0;
+        }
+
+        main {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+
+        h1 {
+            color: var(--primary-color);
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+
+        section {
+            background-color: white;
+            padding: 2rem;
+            margin-bottom: 2rem;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+
+        h2 {
+            color: var(--secondary-color);
+            border-bottom: 2px solid var(--primary-color);
+            padding-bottom: 0.5rem;
+            margin-top: 0;
+        }
+
+        p {
+            margin-bottom: 1rem;
+        }
+
+        @media (max-width: 600px) {
+            main {
+                padding: 1rem;
+            }
+            
+            section {
+                padding: 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <main data-testid="test-about-page">
+        <h1>About Me</h1>
+
+        <section data-testid="test-about-bio">
+            <h2>Biography</h2>
+            <p>
+                I am a passionate developer with a keen interest in web development and technology. 
+                My journey in programming started with a curiosity about how websites work, and it 
+                has evolved into a dedicated pursuit of creating meaningful digital experiences.
+            </p>
+        </section>
+
+        <section data-testid="test-about-goals">
+            <h2>Goals in this Program</h2>
+            <p>
+                My primary goals in this program include:
+            </p>
+            <ul>
+                <li>Mastering modern web development technologies and best practices</li>
+                <li>Building a strong foundation in frontend and backend development</li>
+                <li>Collaborating with other developers and learning from their experiences</li>
+                <li>Creating impactful projects that solve real-world problems</li>
+            </ul>
+        </section>
+
+        <section data-testid="test-about-confidence">
+            <h2>Areas of Low Confidence</h2>
+            <p>
+                While I'm enthusiastic about learning, I acknowledge these areas where I need improvement:
+            </p>
+            <ul>
+                <li>Advanced JavaScript concepts and design patterns</li>
+                <li>Complex database operations and optimization</li>
+                <li>System architecture and scalability considerations</li>
+                <li>Testing methodologies and best practices</li>
+            </ul>
+        </section>
+
+        <section data-testid="test-about-future-note">
+            <h2>Note to Future Self</h2>
+            <p>
+                Remember why you started this journey. Every challenge you face is an opportunity 
+                to learn and grow. Stay curious, keep pushing your boundaries, and never stop 
+                learning. The difficulties you face today will become the strengths you rely on 
+                tomorrow.
+            </p>
+        </section>
+
+        <section data-testid="test-about-extra">
+            <h2>Extra Thoughts</h2>
+            <p>
+                Beyond coding, I believe in the importance of soft skills and community engagement. 
+                Technology is not just about writing code; it's about solving problems and making 
+                a positive impact. I'm excited about the possibilities that lie ahead and the 
+                chance to contribute to meaningful projects.
+            </p>
+        </section>
+    </main>
+</body>
+</html>
